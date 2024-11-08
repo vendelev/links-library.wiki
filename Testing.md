@@ -1,0 +1,4 @@
+- Пирамида тестирования (https://testengineer.ru/testing-pyramid) 
+- Уровни тестирования (https://testengineer.ru/levels-of-software-testing/)
+- От песочных часов к пирамиде: как усовершенствовать структуру тестов (https://habr.com/ru/companies/badoo/articles/652025/)
+- Владимир Хориков — Принципы юнит-тестирования (https://www.youtube.com/watch?v=LkrqqpkKIXE)
