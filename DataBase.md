@@ -1,0 +1,5 @@
+- Параллелизм базы данных в PostgreSQL (https://sql-ex.ru/blogs/?/Parallelizm_bazy_dannyh_v_PostgreSQL.html)
+- Шардирование (sharding). Эпизод 1 (https://habr.com/ru/articles/804827/)
+- Как оптимизировать работу MySQL (http://www.rldp.ru/mysql/mysql80/optimiz.htm)
+- Заметки про ClickHouse. Tutorial 101 — Большая подборка информации (https://ivan-shamaev.ru/clickhouse-101-course-on-learn-clickhouse-com/)
+- Ключевые особенности в архитектуре ClickHouse (https://habr.com/ru/companies/wildberries/articles/821865/)
