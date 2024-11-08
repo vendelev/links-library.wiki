@@ -1,0 +1,4 @@
+- Основы CQRS (https://habr.com/ru/companies/simbirsoft/articles/329970/)
+- Symfony Messenger component for CQRS applications (https://dev.to/patryk/symfony-messenger-component-for-cqrs-applications-884)
+- Commands and Events in a Distributed System (https://betterprogramming.pub/commands-and-events-in-a-distributed-system-282ea5918c49)
+- CQRS на практике (https://blog.byndyu.ru/2014/07/command-and-query-responsibility.html)
