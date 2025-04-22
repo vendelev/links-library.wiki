@@ -4,3 +4,4 @@
   - 3 сезон (https://vkvideo.ru/playlist/-152990965_33, https://rutube.ru/plst/924714/)
 - Паттерны проектирования (https://design-pattern.ru/index.html)
 - DesignPatternsPHP (https://github.com/DesignPatternsPHP/DesignPatternsPHP)
+- Рефакторинг.Гуру: Паттерны проектирования (https://refactoringguru.cn/ru/design-patterns)
