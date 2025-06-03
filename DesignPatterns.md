@@ -5,3 +5,4 @@
 - Паттерны проектирования (https://design-pattern.ru/index.html)
 - DesignPatternsPHP (https://github.com/DesignPatternsPHP/DesignPatternsPHP)
 - Рефакторинг.Гуру: Паттерны проектирования (https://refactoringguru.cn/ru/design-patterns)
+- 32 шаблона проектирования с точки зрения PHP (https://www.youtube.com/watch?v=9X_f2ApKf9I)
